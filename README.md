@@ -1,26 +1,26 @@
 # .NET Interview Guide 🧑‍💻
 
-Інтерактивний довідник питань для .NET інтерв'ю — Junior, Middle, Senior.
+An interactive interview question guide for .NET interviews — Junior, Middle, Senior.
 
-## Функції
-- 📋 Список питань із пошуком та фільтрами
-- ⚡ Режим флеш-карток (питання → перевернути → відповідь)
-- ✅ Відстеження прогресу (зберігається в localStorage)
-- 🌙 Темна / світла тема
-- 📂 Фільтр по рівню та категорії
+## Features
+- 📋 Question list with search and filters
+- ⚡ Flashcard mode (question → flip → answer)
+- ✅ Progress tracking (saved in localStorage)
+- 🌙 Dark / light theme
+- 📂 Filter by level and category
 
-## Локальний запуск
+## Local Run
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Деплой на Vercel (безкоштовно)
+## Deploy to Vercel (Free)
 
-### Варіант 1 — через GitHub (рекомендовано)
+### Option 1 — via GitHub (recommended)
 
-1. Завантажте код на GitHub:
+1. Push your code to GitHub:
 ```bash
 git init
 git add .
@@ -30,11 +30,11 @@ git remote add origin https://github.com/YOUR_USERNAME/dotnet-interview.git
 git push -u origin main
 ```
 
-2. Зайдіть на vercel.com → Sign in with GitHub
-3. "Add New Project" → оберіть репозиторій
-4. Vercel автоматично виявить Vite → Deploy ✅
+2. Go to `vercel.com` → **Sign in with GitHub**
+3. Click **Add New Project** → choose your repository
+4. Vercel will automatically detect Vite → **Deploy** ✅
 
-### Варіант 2 — Vercel CLI
+### Option 2 — Vercel CLI
 
 ```bash
 npm install -g vercel
@@ -42,16 +42,16 @@ vercel login
 vercel --prod
 ```
 
-### Варіант 3 — drag & drop
+### Option 3 — Drag & Drop
 
 ```bash
 npm run build
 ```
-Перетягніть папку dist/ на vercel.com/new
+Drag the `dist/` folder to `vercel.com/new`.
 
-## Структура
+## Structure
 
 src/
-  data.js   — всі питання та відповіді
-  App.jsx   — головний компонент
-  index.css — стилі
+  data.js   — all questions and answers
+  App.jsx   — main component
+  index.css — styles
